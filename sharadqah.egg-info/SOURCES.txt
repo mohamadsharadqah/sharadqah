@@ -1,0 +1,8 @@
+pyproject.toml
+sharadqah.py
+sharadqah.egg-info/PKG-INFO
+sharadqah.egg-info/SOURCES.txt
+sharadqah.egg-info/dependency_links.txt
+sharadqah.egg-info/entry_points.txt
+sharadqah.egg-info/requires.txt
+sharadqah.egg-info/top_level.txt

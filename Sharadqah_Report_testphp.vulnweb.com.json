@@ -1,0 +1,14 @@
+{
+    "target": "testphp.vulnweb.com",
+    "final_url": "http://testphp.vulnweb.com",
+    "timestamp": "2026-08-08T07:51:32.013718",
+    "findings": [
+        {
+            "severity": "INFO",
+            "title": "HTTP Request Error",
+            "evidence": "HTTPConnectionPool(host='testphp.vulnweb.com', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='testphp.vulnweb.com', port=80) at 0x7fc62931be10>, 'Connection to testphp.vulnweb.com timed out. (connect timeout=15)'))",
+            "recommendation": "Verify target availability and network connectivity.",
+            "category": "Connectivity"
+        }
+    ]
+}
