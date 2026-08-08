@@ -1,7 +1,0 @@
-Metadata-Version: 2.4
-Name: sharadqah
-Version: 1.0.0
-Summary: Academic Web Vulnerability Assessment Framework
-Requires-Python: >=3.10
-Requires-Dist: requests>=2.31.0
-Requires-Dist: beautifulsoup4>=4.12.0

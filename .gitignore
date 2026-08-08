@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+
+build/
+dist/
+*.egg-info/
+
+Sharadqah_Report_*.html
+Sharadqah_Report_*.json
+
+.venv/
+venv/
