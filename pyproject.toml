@@ -1,27 +1,50 @@
 [build-system]
-requires = ["setuptools>=68", "wheel"]
+requires = ["setuptools>=77.0.3", "wheel"]
 build-backend = "setuptools.build_meta"
 
 
 [project]
 name = "sharadqah"
 version = "1.0.0"
-
 description = "Academic Web Vulnerability Assessment Framework"
-
 requires-python = ">=3.10"
+
+authors = [
+    {name = "Mohamad Khaled Sharadqah"}
+]
 
 dependencies = [
     "requests>=2.31.0",
     "beautifulsoup4>=4.12.0"
 ]
 
+keywords = [
+    "security",
+    "web-security",
+    "vulnerability-scanner",
+    "pentesting",
+    "cybersecurity"
+]
+
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Operating System :: POSIX :: Linux",
+    "Topic :: Security"
+]
+
 
 [project.scripts]
-
 sharadqah = "sharadqah:main"
 
 
-[tool.setuptools]
+[project.urls]
+Homepage = "https://github.com/mohamadsharadqah/sharadqah"
+Repository = "https://github.com/mohamadsharadqah/sharadqah"
+Issues = "https://github.com/mohamadsharadqah/sharadqah/issues"
 
+
+[tool.setuptools]
 py-modules = ["sharadqah"]
